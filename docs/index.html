@@ -11,17 +11,16 @@
       box-sizing: border-box;
     }
 
-    html, body {
-      height: 100%;
-      width: 100%;
-    }
-
     body {
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh; /* Adapts properly to mobile browser address bars */
+      background-color: #000;
       background-image: url('image.png');
-      background-size: cover;
+      background-size: contain; /* Shows the entire image without cropping on phones */
       background-position: center;
       background-repeat: no-repeat;
-      background-color: #000;
+      overflow: hidden;
     }
   </style>
 </head>
